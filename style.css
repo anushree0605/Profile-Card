@@ -1,0 +1,46 @@
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f6f9;
+}
+
+.profile-card {
+    width: 380px;
+    border: none;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+    transition: 0.4s;
+}
+
+.profile-card:hover {
+    transform: translateY(-8px);
+}
+
+.top-section {
+    height: 140px;
+    background: linear-gradient(135deg, #198754, #20c997);
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #fff;
+    margin-top: -70px;
+}
+
+.tech-badge {
+    background: #e9f7ef;
+    color: #198754;
+    font-weight: 600;
+    margin: 3px;
+}
+
+.follow-btn {
+    border-radius: 30px;
+    padding: 10px 25px;
+}
